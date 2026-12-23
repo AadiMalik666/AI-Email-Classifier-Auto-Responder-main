@@ -1,5 +1,7 @@
 # Smart Email Sorter
 
+**Created and owned by Abdul Ahad Razaq**
+
 A Python tool that reads unread Gmail messages, classifies each as a **query**, **complaint** or **urgent** with a locally trained model, then labels it and sends a suitable template reply. Urgent mail is starred and left for a person.
 
 ## The problem
@@ -40,8 +42,8 @@ flowchart LR
 Requires Python 3.10 or later.
 
 ```bash
-git clone <repository-url>
-cd AI-Email-Classifier-Auto-Responder
+git clone https://github.com/AadiMalik666/AI-Email-Classifier-Auto-Responder-main.git
+cd AI-Email-Classifier-Auto-Responder-main
 python3 -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
@@ -129,3 +131,9 @@ The tests cover text cleaning, the dataset, core predictions, reply and label ac
 - Collect more varied, real-world training data
 - Leave low-confidence messages for manual review
 - Move from app passwords to OAuth 2.0
+
+## Author and ownership
+
+Designed and built by **Abdul Ahad Razaq**.
+
+Copyright © 2026 Abdul Ahad Razaq. Released under the [MIT License](LICENSE): you may use and change this project, but you must keep the copyright notice.
